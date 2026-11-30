@@ -171,10 +171,10 @@ quede sin pared exterior se avisa.
 
 | Proveedor | Costo | Setup | Velocidad |
 |---|---|---|---|
-| **Groq** *(recomendado)* | 🟢 Gratis, sin tarjeta | 2 min · solo email | ⚡ 100+ tokens/s |
-| **Ollama** *(local)* | 🟢 Gratis | 10 min · descarga ~5 GB | ⚠️ Según tu PC |
-| **Proxy** *(demo)* | 🟢 Gratis* | Pide URL al operador | ⚡ Igual que Groq |
-| **Claude** *(sin probar con la API real)* | 🟡 De pago | Clave API de Anthropic | ⚡ Rápido |
+| **Groq** *(recomendado)* |  Gratis, sin tarjeta | 2 min · solo email |  100+ tokens/s |
+| **Ollama** *(local)* |  Gratis | 10 min · descarga ~5 GB |  Según tu PC |
+| **Proxy** *(demo)* |  Gratis* | Pide URL al operador |  Igual que Groq |
+| **Claude** *(sin probar con la API real)* |  De pago | Clave API de Anthropic |  Rápido |
 
 \* Sujeto al límite de peticiones que fije el operador del servidor demo.
 
